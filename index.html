@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SUZAN - Home</title>
+  <style>
+    /* General Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f9f9f9;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #222;
+      color: #fff;
+      padding: 15px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    #nam h2 {
+      margin: 0;
+      font-size: 24px;
+      color: #00bcd4;
+    }
+
+    #tabs, #sin {
+      display: flex;
+      gap: 10px;
+    }
+
+    #tabz {
+      background: #00bcd4;
+      border: none;
+      padding: 8px 15px;
+      color: #fff;
+      cursor: pointer;
+      border-radius: 4px;
+      transition: background 0.3s;
+    }
+
+    #tabz:hover {
+      background: #0097a7;
+    }
+
+    #hole {
+      padding: 20px;
+    }
+
+    h1, h2, h3 {
+      margin-bottom: 10px;
+    }
+
+    #tplfpg {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    #lin, #btmdctr {
+      background: #00bcd4;
+      border: none;
+      padding: 10px 20px;
+      color: #fff;
+      cursor: pointer;
+      border-radius: 4px;
+      transition: background 0.3s;
+    }
+
+    #lin:hover, #btmdctr:hover {
+      background: #0097a7;
+    }
+
+    #mdlctr {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      margin-bottom: 30px;
+    }
+
+    #txtctr, #imgctr {
+      background: #fff;
+      padding: 15px;
+      border-radius: 6px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    #wrkctr {
+      margin: 20px 0;
+      background: #fff;
+      padding: 15px;
+      border-radius: 6px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    iframe {
+      width: 100%;
+      height: 200px;
+      border: none;
+      background: #eee;
+    }
+
+    #cmts {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 15px;
+      margin-top: 20px;
+    }
+
+    #cmts div {
+      background: #fff;
+      padding: 15px;
+      border-radius: 6px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    footer {
+      background: #222;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+      margin-top: 40px;
+    }
+
+    footer a {
+      color: #00bcd4;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    /* Responsive Design */
+    @media (max-width: 768px) {
+      header {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      #mdlctr {
+        grid-template-columns: 1fr;
+      }
+
+      #cmts {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<header>
+  <div id="nam">
+    <h2>SUZAN</h2>
+  </div>
+  <nav id="tabs">
+    <button id="tabz">Portfolio</button>
+    <button id="tabz">Files</button>
+    <button id="tabz">Vibe Coder</button>
+    <button id="tabz">Blog</button>
+    <button id="tabz">About SUZAN</button>
+  </nav>
+  <div id="sin">
+    <button id="tabz">Contact Me</button>
+  </div>
+</header>
+<body>
+  <div id="hole">
+    <div id="tplfpg">
+      <h1>Hi, welcome to SUZAN's home page</h1>
+      <p id="bdtxt">At SUZAN, we believe the future of work is about collaboration between people and AI.
+        Our mission is to create intelligent automation services powered by AI agents that lighten the 
+        workload, not replace it.
+      </p>
+      <button id="lin">More</button>
+    </div>
+    <div id="tprtpg">
+      <div id="undright">
+        <button id="lin">View More</button>
+      </div>
+    </div>
+    <div id="ctr">
+      <div id="hdctr">
+        <h2>What services we provide</h2>
+      </div>
+      <div id="mdlctr">
+        <div id="txtctr">
+          <h3>AI Powered Automations</h3>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit...</p>
+        </div>
+        <div id="imgctr">
+          <img src="#" alt="AI automation illustration">
+        </div>
+        <div id="txtctr">
+          <h3>Workflow Personalization</h3>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit...</p>
+        </div>
+        <div id="imgctr">
+          <img src="#" alt="Workflow personalization illustration">
+        </div>
+        <div id="txtctr">
+          <h3>AI Virtual Assistance</h3>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit...</p>
+        </div>
+        <div id="imgctr">
+          <img src="#" alt="Virtual assistant illustration">
+        </div>
+        <div id="txtctr">
+          <h3>Social Media Management</h3>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit...</p>
+        </div>
+        <div id="imgctr">
+          <img src="#" alt="Social media management illustration">
+        </div>
+        <div id="txtctr">
+          <h3>Training AI</h3>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit...</p>
+        </div>
+        <div id="imgctr">
+          <img src="#" alt="AI training illustration">
+        </div>
+      </div>
+    </div>
+    <div id="mdctr">
+      <div id="hdmdctr">
+        <button id="btmdctr">VIEW OUR WORK</button>
+      </div>
+      <div id="wrkctr">
+        <h3>AI Automations</h3>
+        <iframe title="AI Automation Demo"></iframe>
+      </div>
+      <div id="wrkctr">
+        <h3>AI Automations</h3>
+        <iframe title="AI Automation Demo"></iframe>
+      </div>
+      <div id="wrkctr">
+        <h3>AI Automations</h3>
+        <iframe title="AI Automation Demo"></iframe>
+      </div>
+    </div>
+    <div id="dnctr">
+      <div id="ftdnctr">
+        <h2>What our customers have to say about us</h2>
+      </div>
+      <div id="cmts">
+        <div id="cmt1">Lorem ipsum dolor sit amet consectetur adipisicing elit...</div>
+        <div id="cmt2">Lorem ipsum dolor sit amet consectetur adipisicing elit...</div>
+        <div id="cmt3">Lorem ipsum dolor sit amet consectetur adipisicing elit...</div>
+        <div id="cmt4">Lorem ipsum dolor sit amet consectetur adipisicing elit...</div>
+      </div>
+    </div>
+  </div>
+</body>
+<footer id="footer">
+  <div id="ftcontent">
+    <h3>SUZAN</h3>
+    <p>Building a future where people and AI work side by side.</p>
+  </div>
+  <div id="ftlinks">
+    <ul>
+      <li><a href="#">Portfolio</a></li>
+      <li><a href="#">Files</a></li>
+      <li><a href="#">Vibe Coder</a></li>
+     
